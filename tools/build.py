@@ -12,7 +12,7 @@ from pathlib import Path
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://truckmeasure.rishinkalra.com"
 APP_ID = "6842328230"
-LIVE = False  # in App Review; set True when it is on the App Store
+LIVE = True  # on the App Store since 14 December 2026
 STORE = f"https://apps.apple.com/app/apple-store/id{APP_ID}?pt=129732472&ct=website&mt=8"
 CONTACT = os.environ.get("TM_CONTACT_EMAIL", "").strip()
 ISSUES = "https://github.com/rishinkalra/truckmeasure-web/issues/new"
